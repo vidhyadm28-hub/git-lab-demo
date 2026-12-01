@@ -1,1 +1,1 @@
-Version: A+b
+Version: A
